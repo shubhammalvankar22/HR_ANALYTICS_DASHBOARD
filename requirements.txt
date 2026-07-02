@@ -1,0 +1,28 @@
+# ────────────────────────────────────────────────
+# HR Analytics Dashboard — Python Requirements
+# Install: pip install -r requirements.txt
+# ────────────────────────────────────────────────
+
+# Web Framework
+streamlit>=1.35.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+
+# Visualization
+plotly>=5.18.0
+
+# Database (Optional — for MySQL integration)
+sqlalchemy>=2.0.0
+mysql-connector-python>=8.3.0
+pymysql>=1.1.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nbformat>=5.9.0
+
+# Utilities
+python-dateutil>=2.9.0
