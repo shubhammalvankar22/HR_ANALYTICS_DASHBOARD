@@ -1,10 +1,6 @@
-# 👥 HR Analytics Dashboard
+# 👥 [HR Analytics Dashboard](https://hr-analytics-dashboard22.streamlit.app/)
 
 > A production-ready, portfolio-grade HR Analytics Dashboard built with Python, Streamlit, and Plotly — delivering Power BI–quality insights without Power BI.
-
-![Dashboard Preview](screenshots/dashboard_preview.png)
-
----
 
 ## 🚀 Quick Start
 
@@ -21,10 +17,6 @@ python data/data_prep.py
 # 4. Launch the dashboard
 streamlit run dashboard/app.py
 ```
-
-Open your browser at **http://localhost:8501** — the dashboard loads instantly.
-
----
 
 ## 📊 Dashboard Sections
 
